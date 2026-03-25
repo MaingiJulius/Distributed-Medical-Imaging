@@ -1,0 +1,28 @@
+# Python virtual environments
+.venv/
+venv/
+ENV/
+
+# Keras/TensorFlow
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Medical Data (Too large for GitHub)
+data/
+*.npy
+*.png
+*.jpg
+*.jpeg
+
+# Models (Over 100MB should be on Git LFS or hosted elsewhere)
+models/*.h5
+
+# Streamlit
+.streamlit/
+
+# OS specific
+.DS_Store
+Thumbs.db

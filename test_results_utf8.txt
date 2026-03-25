@@ -1,0 +1,30 @@
+﻿python : WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+At line:1 char:1
++ python test_model.py > test_results.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING: All lo...itten to STDERR:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+I0000 00:00:1774372251.839311   25568 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off 
+errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1774372262.147235   25568 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off 
+errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\keras\src\backend\tensorflow\core.py:232: The name tf.placeholder is deprecated. 
+Please use tf.compat.v1.placeholder instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use 
+WSL2 or the TensorFlow-DirectML plugin.
+Loading weights from: models\distributed_medical_model.h5
+Result for Normal-4.png: Tuberculosis (87.27%)
+Full Distribution: {'Normal': np.float32(0.015140596), 'COVID-19': np.float32(0.097378574), 'Tuberculosis': np.float32(0.87266123), 'Lung_Opacity': np.float32(0.014819493)}
+
+Result for COVID-4.png: COVID-19 (100.00%)
+Full Distribution: {'Normal': np.float32(1.6379949e-09), 'COVID-19': np.float32(0.99999106), 'Tuberculosis': np.float32(2.2592253e-08), 'Lung_Opacity': np.float32(8.969466e-06)}
+
+Result for Tuberculosis-6.png: Tuberculosis (99.88%)
+Full Distribution: {'Normal': np.float32(9.732271e-07), 'COVID-19': np.float32(0.0008545512), 'Tuberculosis': np.float32(0.9987697), 'Lung_Opacity': np.float32(0.0003747498)}
+
+Result for Lung_Opacity-1.png: Lung_Opacity (99.82%)
+Full Distribution: {'Normal': np.float32(9.938948e-06), 'COVID-19': np.float32(0.0018084502), 'Tuberculosis': np.float32(2.2332562e-05), 'Lung_Opacity': np.float32(0.99815935)}
+

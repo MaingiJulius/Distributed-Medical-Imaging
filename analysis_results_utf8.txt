@@ -1,0 +1,54 @@
+﻿python : WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+At line:1 char:1
++ python analyze_normal.py > analysis_results.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING: All lo...itten to STDERR:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+I0000 00:00:1774376991.167378   83680 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off 
+errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1774377006.789247   83680 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off 
+errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\keras\src\backend\tensorflow\core.py:232: The name tf.placeholder is deprecated. 
+Please use tf.compat.v1.placeholder instead.
+
+--- Testing (training=False, use_bgr=True) ---
+Normal-10.png   -> Lung_Opacity    | Normal Conf:   0.00%
+Normal-10116.png -> Lung_Opacity    | Normal Conf:   0.01%
+Normal-10170.png -> COVID-19        | Normal Conf:   0.00%
+Normal-10186.png -> Lung_Opacity    | Normal Conf:   0.00%
+Normal-120.png  -> COVID-19        | Normal Conf:   0.00%
+Normal-15.png   -> Lung_Opacity    | Normal Conf:   0.00%
+Normal-2.png    -> Lung_Opacity    | Normal Conf:   0.04%
+Normal-23.png   -> Lung_Opacity    | Normal Conf:   0.00%
+Normal-3498.png -> Lung_Opacity    | Normal Conf:   0.06%
+Normal-4.png    -> Tuberculosis    | Normal Conf:   1.51%
+Summary: {np.str_('COVID-19'): np.int64(2), np.str_('Lung_Opacity'): np.int64(7), np.str_('Tuberculosis'): np.int64(1)}
+
+--- Testing (training=True, use_bgr=True) ---
+Normal-10.png   -> Lung_Opacity    | Normal Conf:  11.41%
+Normal-10116.png -> Lung_Opacity    | Normal Conf:  24.43%
+Normal-10170.png -> Lung_Opacity    | Normal Conf:  30.10%
+Normal-10186.png -> Normal          | Normal Conf:  46.14%
+Normal-120.png  -> Normal          | Normal Conf:  43.79%
+Normal-15.png   -> COVID-19        | Normal Conf:   9.16%
+Normal-2.png    -> Lung_Opacity    | Normal Conf:  17.55%
+Normal-23.png   -> Lung_Opacity    | Normal Conf:  23.41%
+Normal-3498.png -> Lung_Opacity    | Normal Conf:  16.61%
+Normal-4.png    -> Lung_Opacity    | Normal Conf:  18.54%
+Summary: {np.str_('COVID-19'): np.int64(1), np.str_('Lung_Opacity'): np.int64(7), np.str_('Normal'): np.int64(2)}
+
+--- Testing (training=False, use_bgr=False) ---
+Normal-10.png   -> Lung_Opacity    | Normal Conf:   0.00%
+Normal-10116.png -> Lung_Opacity    | Normal Conf:   0.02%
+Normal-10170.png -> COVID-19        | Normal Conf:   0.00%
+Normal-10186.png -> Lung_Opacity    | Normal Conf:   0.00%
+Normal-120.png  -> COVID-19        | Normal Conf:   0.00%
+Normal-15.png   -> Lung_Opacity    | Normal Conf:   0.00%
+Normal-2.png    -> Lung_Opacity    | Normal Conf:   0.06%
+Normal-23.png   -> Lung_Opacity    | Normal Conf:   0.00%
+Normal-3498.png -> Lung_Opacity    | Normal Conf:   0.10%
+Normal-4.png    -> Tuberculosis    | Normal Conf:   1.49%
+Summary: {np.str_('COVID-19'): np.int64(2), np.str_('Lung_Opacity'): np.int64(7), np.str_('Tuberculosis'): np.int64(1)}
+
